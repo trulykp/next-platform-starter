@@ -10,32 +10,9 @@ const nextConfig = {
         permanent: false,
       },
       {
-        source: '/old-blog/:slug',
-        destination: '/classics',
-        permanent: true,
-      },
-      {
         source: '/github',
         destination: 'https://github.com/netlify-templates/next-platform-starter',
         permanent: false,
-      },
-      {
-        source: '/home',
-        destination: '/',
-        permanent: true,
-      },
-    ];
-  },
-  
-  rewrites() {
-    return [
-      {
-        source: '/api/health',
-        destination: '/quotes/random',
-      },
-      {
-        source: '/blog',
-        destination: '/classics',
       },
     ];
   },
